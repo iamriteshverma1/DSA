@@ -35,6 +35,7 @@ and improve problem-solving skills.
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/iamriteshverma1/DSA/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/iamriteshverma1/DSA/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/iamriteshverma1/DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/iamriteshverma1/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/iamriteshverma1/DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Math
 |  |
@@ -109,6 +110,7 @@ and improve problem-solving skills.
 | [0043-multiply-strings](https://github.com/iamriteshverma1/DSA/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/iamriteshverma1/DSA/tree/master/0067-add-binary) |
 | [0735-asteroid-collision](https://github.com/iamriteshverma1/DSA/tree/master/0735-asteroid-collision) |
+| [2295-replace-elements-in-an-array](https://github.com/iamriteshverma1/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [3174-clear-digits](https://github.com/iamriteshverma1/DSA/tree/master/3174-clear-digits) |
 | [3360-stone-removal-game](https://github.com/iamriteshverma1/DSA/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/iamriteshverma1/DSA/tree/master/3498-reverse-degree-of-a-string) |
@@ -136,6 +138,7 @@ and improve problem-solving skills.
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/iamriteshverma1/DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/iamriteshverma1/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2126-destroying-asteroids](https://github.com/iamriteshverma1/DSA/tree/master/2126-destroying-asteroids) |
+| [2295-replace-elements-in-an-array](https://github.com/iamriteshverma1/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/iamriteshverma1/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/iamriteshverma1/DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/iamriteshverma1/DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
