@@ -304,6 +304,7 @@ and improve problem-solving skills.
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/iamriteshverma1/DSA/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/iamriteshverma1/DSA/tree/master/0100-same-tree) |
 | [0112-path-sum](https://github.com/iamriteshverma1/DSA/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/iamriteshverma1/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/iamriteshverma1/DSA/tree/master/0145-binary-tree-postorder-traversal) |
@@ -311,6 +312,7 @@ and improve problem-solving skills.
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/iamriteshverma1/DSA/tree/master/0100-same-tree) |
 | [0112-path-sum](https://github.com/iamriteshverma1/DSA/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/iamriteshverma1/DSA/tree/master/0200-number-of-islands) |
 | [0279-perfect-squares](https://github.com/iamriteshverma1/DSA/tree/master/0279-perfect-squares) |
@@ -355,6 +357,7 @@ and improve problem-solving skills.
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/iamriteshverma1/DSA/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/iamriteshverma1/DSA/tree/master/0100-same-tree) |
 | [0112-path-sum](https://github.com/iamriteshverma1/DSA/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/iamriteshverma1/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/iamriteshverma1/DSA/tree/master/0145-binary-tree-postorder-traversal) |
@@ -362,6 +365,7 @@ and improve problem-solving skills.
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/iamriteshverma1/DSA/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/iamriteshverma1/DSA/tree/master/0100-same-tree) |
 | [0112-path-sum](https://github.com/iamriteshverma1/DSA/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/iamriteshverma1/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/iamriteshverma1/DSA/tree/master/0145-binary-tree-postorder-traversal) |
