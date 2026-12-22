@@ -37,6 +37,7 @@ and improve problem-solving skills.
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/iamriteshverma1/DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/iamriteshverma1/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/iamriteshverma1/DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/iamriteshverma1/DSA/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 ## Math
 |  |
 | ------- |
@@ -147,6 +148,7 @@ and improve problem-solving skills.
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/iamriteshverma1/DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3524-find-x-value-of-array-i](https://github.com/iamriteshverma1/DSA/tree/master/3524-find-x-value-of-array-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/iamriteshverma1/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/iamriteshverma1/DSA/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/iamriteshverma1/DSA/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/iamriteshverma1/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/iamriteshverma1/DSA/tree/master/4061-minimum-queen-moves-to-reach-target) |
@@ -205,6 +207,7 @@ and improve problem-solving skills.
 | [2089-find-target-indices-after-sorting-array](https://github.com/iamriteshverma1/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2126-destroying-asteroids](https://github.com/iamriteshverma1/DSA/tree/master/2126-destroying-asteroids) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/iamriteshverma1/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/iamriteshverma1/DSA/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/iamriteshverma1/DSA/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Linked List
 |  |
@@ -301,6 +304,7 @@ and improve problem-solving skills.
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/iamriteshverma1/DSA/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2126-destroying-asteroids](https://github.com/iamriteshverma1/DSA/tree/master/2126-destroying-asteroids) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/iamriteshverma1/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/iamriteshverma1/DSA/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/iamriteshverma1/DSA/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/iamriteshverma1/DSA/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Depth-First Search
