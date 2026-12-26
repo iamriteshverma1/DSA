@@ -38,6 +38,7 @@ and improve problem-solving skills.
 | [2295-replace-elements-in-an-array](https://github.com/iamriteshverma1/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/iamriteshverma1/DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/iamriteshverma1/DSA/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
+| [3842-toggle-light-bulbs](https://github.com/iamriteshverma1/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -116,6 +117,7 @@ and improve problem-solving skills.
 | [3174-clear-digits](https://github.com/iamriteshverma1/DSA/tree/master/3174-clear-digits) |
 | [3360-stone-removal-game](https://github.com/iamriteshverma1/DSA/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/iamriteshverma1/DSA/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/iamriteshverma1/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Array
 |  |
 | ------- |
@@ -151,6 +153,7 @@ and improve problem-solving skills.
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/iamriteshverma1/DSA/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/iamriteshverma1/DSA/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/iamriteshverma1/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/iamriteshverma1/DSA/tree/master/3842-toggle-light-bulbs) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/iamriteshverma1/DSA/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Binary Search
 |  |
@@ -209,6 +212,7 @@ and improve problem-solving skills.
 | [2567-minimum-score-by-changing-two-elements](https://github.com/iamriteshverma1/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/iamriteshverma1/DSA/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/iamriteshverma1/DSA/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3842-toggle-light-bulbs](https://github.com/iamriteshverma1/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
 | ------- |
