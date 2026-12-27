@@ -58,6 +58,7 @@ and improve problem-solving skills.
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/iamriteshverma1/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/iamriteshverma1/DSA/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/iamriteshverma1/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/iamriteshverma1/DSA/tree/master/3894-traffic-signal-color) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/iamriteshverma1/DSA/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## String
 |  |
@@ -89,6 +90,7 @@ and improve problem-solving skills.
 | [2833-furthest-point-from-origin](https://github.com/iamriteshverma1/DSA/tree/master/2833-furthest-point-from-origin) |
 | [3174-clear-digits](https://github.com/iamriteshverma1/DSA/tree/master/3174-clear-digits) |
 | [3498-reverse-degree-of-a-string](https://github.com/iamriteshverma1/DSA/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/iamriteshverma1/DSA/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -118,6 +120,7 @@ and improve problem-solving skills.
 | [3360-stone-removal-game](https://github.com/iamriteshverma1/DSA/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/iamriteshverma1/DSA/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/iamriteshverma1/DSA/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/iamriteshverma1/DSA/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
